@@ -2,18 +2,18 @@ Welcome to the Experiments wiki!
 
 Learning topics:
 * Creating android libraries in
-** Java
-** C#
-** F#
-** Python
+  * Java
+  * C#
+  * F#
+  * Python
 * Using android libraries from
-** Java
-** C#
-** Python
+  * Java
+  * C#
+  * Python
 * Chromecast technology
-** Game API
+  * Game API
 * ASP.NET Core
-** SignalR
+  * SignalR
 * Javascript
 * Fiddler
 
