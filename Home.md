@@ -14,6 +14,7 @@ Learning topics:
   * Game API
 * ASP.NET Core
   * SignalR
+    * https://radu-matei.github.io/blog/aspnet-core-mvc-signalr/
 * Javascript
 * Fiddler
 
